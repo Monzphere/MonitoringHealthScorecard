@@ -1,0 +1,29 @@
+{
+	"manifest_version": 2,
+	"id": "monitoring-health-scorecard",
+	"name": "Monitoring Health Scorecard",
+	"version": "1.0",
+	"namespace": "MonitoringHealthScorecard",
+	"author": "MonZphere",
+	"url": "https://monzphere.com",
+	"description": "Grades your Zabbix monitoring data-quality with a single A-F letter and a red/amber/green matrix: unsupported items, stale collection, blind hosts and never-alerted metrics.",
+	"actions": {
+		"monitoring.scorecard.view": {
+			"class": "CControllerMonitoringScorecardView",
+			"view": "monitoring.scorecard.view",
+			"layout": "layout.htmlpage"
+		},
+		"monitoring.scorecard.data": {
+			"class": "CControllerMonitoringScorecardData"
+		},
+		"monitoring.scorecard.disable": {
+			"class": "CControllerMonitoringScorecardDisable"
+		}
+	},
+	"assets": {
+		"css": [
+			"blue-theme.css",
+			"dark-theme.css"
+		]
+	}
+}

@@ -1,0 +1,79 @@
+[theme="dark-theme"] .mnz-mhs-cat,
+[theme="hc-dark"] .mnz-mhs-cat,
+[theme="dark-theme"] .mnz-mhs-drill,
+[theme="hc-dark"] .mnz-mhs-drill {
+	background: rgba(255,255,255,.04);
+}
+
+[theme="dark-theme"] .mnz-mhs-ring-track,
+[theme="hc-dark"] .mnz-mhs-ring-track {
+	stroke: rgba(255,255,255,.10);
+}
+
+[theme="dark-theme"] .mnz-mhs-verdict,
+[theme="hc-dark"] .mnz-mhs-verdict,
+[theme="dark-theme"] .mnz-mhs-score-num,
+[theme="hc-dark"] .mnz-mhs-score-num,
+[theme="dark-theme"] .mnz-mhs-stat-num,
+[theme="hc-dark"] .mnz-mhs-stat-num,
+[theme="dark-theme"] .mnz-mhs-drill-head,
+[theme="hc-dark"] .mnz-mhs-drill-head {
+	color: #e6e6e6;
+}
+
+[theme="dark-theme"] .mnz-mhs-cat--na .mnz-mhs-cat-count,
+[theme="hc-dark"] .mnz-mhs-cat--na .mnz-mhs-cat-count {
+	color: #c2ccd8;
+}
+
+[theme="dark-theme"] .mnz-mhs-cat-label,
+[theme="hc-dark"] .mnz-mhs-cat-label {
+	color: #b8c2cf;
+}
+
+[theme="dark-theme"] .mnz-mhs-help-body,
+[theme="hc-dark"] .mnz-mhs-help-body {
+	color: #c2c2c2;
+}
+
+[theme="dark-theme"] .mnz-mhs-help summary,
+[theme="hc-dark"] .mnz-mhs-help summary {
+	color: #e6e6e6;
+}
+
+[theme="dark-theme"] .mnz-mhs-bar,
+[theme="hc-dark"] .mnz-mhs-bar {
+	background: rgba(255,255,255,.08);
+}
+
+[theme="dark-theme"] .mnz-mhs-drill-head,
+[theme="hc-dark"] .mnz-mhs-drill-head {
+	border-bottom-color: rgba(255,255,255,.10);
+}
+
+[theme="dark-theme"] .mnz-mhs-cat--clickable:hover,
+[theme="hc-dark"] .mnz-mhs-cat--clickable:hover {
+	background: rgba(255,255,255,.08);
+}
+
+[theme="dark-theme"] .mnz-mhs-result,
+[theme="hc-dark"] .mnz-mhs-result {
+	color: #c2c2c2;
+}
+
+[theme="dark-theme"] .mnz-mhs-src,
+[theme="hc-dark"] .mnz-mhs-src {
+	background: rgba(255,255,255,.08);
+	color: #9fb0c4;
+}
+
+[theme="dark-theme"] .mnz-mhs-key,
+[theme="hc-dark"] .mnz-mhs-key {
+	color: #9fb0c4;
+}
+
+[theme="dark-theme"] .mnz-mhs-error,
+[theme="hc-dark"] .mnz-mhs-error {
+	background: #3a2626;
+	color: #f0b8b8;
+}
